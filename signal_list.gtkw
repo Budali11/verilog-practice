@@ -1,0 +1,37 @@
+[*]
+[*] GTKWave Analyzer v3.3.104 (w)1999-2020 BSI
+[*] Wed Dec 11 07:54:31 2024
+[*]
+[dumpfile] "/home/budali11/workbench/plora_v/tb_btf.vcd"
+[dumpfile_mtime] "Wed Dec 11 07:35:34 2024"
+[dumpfile_size] 49249536
+[savefile] "/home/budali11/workbench/plora_v/signal_list.gtkw"
+[timestart] 0
+[size] 1000 600
+[pos] -2479 309
+*-6.000000 90 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1
+[treeopen] tb_btf.
+[sst_width] 214
+[signals_width] 270
+[sst_expanded] 1
+[sst_vpaned_height] 151
+@28
+tb_btf.clk
+tb_btf.rst_n
+@22
+tb_btf.Xp_real[23:0]
+tb_btf.Xp_imag[23:0]
+tb_btf.Xq_real[23:0]
+tb_btf.Xq_imag[23:0]
+tb_btf.u_btf.W_real[23:0]
+tb_btf.u_btf.W_imag[23:0]
+tb_btf.u_btf.Xq_mul_W_real[23:0]
+tb_btf.u_btf.Xq_mul_W_imag[23:0]
+tb_btf.Yp_real[23:0]
+tb_btf.Yp_imag[23:0]
+tb_btf.u_btf.Yq_real[23:0]
+tb_btf.u_btf.Yq_imag[23:0]
+tb_btf.u_btf.Xp_real_[23:0]
+tb_btf.u_btf.Xp_imag_[23:0]
+[pattern_trace] 1
+[pattern_trace] 0
