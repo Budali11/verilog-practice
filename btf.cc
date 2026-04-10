@@ -8772,6 +8772,7 @@ vector<complex<double>> fft(vector<complex<double>> input_x)
         int W_index = kk * (N >> (1 + ii));
         Y[index] = X[index] + W[W_index] * X[index + (1 << ii)];
         Y[index + (1 << ii)] = X[index] - W[W_index] * X[index + (1 << ii)];
+        cout << kk + (1 << ii) * jj << endl;
       }
     }
     X = Y;

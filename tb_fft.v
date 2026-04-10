@@ -61,7 +61,7 @@ fft #(512) u_fft (
   .W_imag_flat   (W_imag_flat  ),
   .y_real        (y_real       ),
   .y_imag        (y_imag       ),
-  .valid         (valid        )
+  .output_valid  (valid        )
 );
 
 endmodule
