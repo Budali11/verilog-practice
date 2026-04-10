@@ -1,0 +1,24 @@
+# Build outputs
+/build/
+
+# Simulation outputs
+*.vcd
+*.fst
+*.lxt
+*.lxt2
+*.vvp
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Editor / local tooling
+.idea/
+.codex
+
+# OS cruft
+.DS_Store
+Thumbs.db
+
+# Backup / temp files
+*~

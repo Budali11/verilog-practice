@@ -1,6 +1,0 @@
-module plora (
-  input []
-);
-
-
-endmodule
